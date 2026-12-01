@@ -40,7 +40,9 @@ sites:
 status-website:
   # No custom domain yet: served from https://illuminationlab.github.io/status
   baseUrl: /status
-  logoUrl: https://raw.githubusercontent.com/upptime/upptime.js.org/master/static/img/icon.svg
+  logoUrl: https://illuminationlab.io/public/brand/icon-512.png
+  favicon: https://illuminationlab.io/public/brand/favicon-32.png
+  faviconSvg: https://illuminationlab.io/public/brand/favicon.svg
   name: Illumination Lab Status
   introTitle: "**Illumination Lab** service status"
   introMessage: Uptime for our sites and lead intake, checked every few minutes.
